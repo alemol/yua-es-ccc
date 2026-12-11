@@ -1,0 +1,353 @@
+{
+  "pairs": 14332,
+  "words_yua_whitespace": 75302,
+  "words_es_whitespace": 78147,
+  "types_yua_whitespace": 3103,
+  "types_es_whitespace": 2548,
+  "types_yua_normalized": 2881,
+  "types_es_normalized": 2089,
+  "mean_len_yua": 5.25,
+  "mean_len_es": 5.45,
+  "median_len_yua": 5.0,
+  "median_len_es": 5.0,
+  "max_len_yua": 12,
+  "max_len_es": 14,
+  "unique_yua": 13052,
+  "unique_es": 11570,
+  "repeated_yua_sentences": 1269,
+  "pairs_with_repeated_yua": 2549,
+  "repeated_yua_explained_by_gender": 1176,
+  "repeated_es_sentences": 2029,
+  "pairs_with_repeated_es": 4791,
+  "max_yua_renderings_of_one_es": 10,
+  "pairs_with_one_word_yua_neighbour": 11965,
+  "variant_groups": 4327,
+  "singleton_groups": 2489,
+  "pairs_in_multi_member_groups": 11843,
+  "largest_groups": [
+    426,
+    343,
+    213,
+    206,
+    169,
+    143,
+    115,
+    110,
+    107,
+    101
+  ],
+  "mean_group_size": 3.31,
+  "groups_spanning_contexts": 175,
+  "per_context": [
+    {
+      "context_id": "COMMC0001",
+      "label": "kiiwikil-Mercado",
+      "pairs": 488,
+      "unique_yua": 437,
+      "unique_es": 318,
+      "variant_groups": 186,
+      "mean_len_yua": 5.71,
+      "mean_len_es": 6.12
+    },
+    {
+      "context_id": "COMMC0002",
+      "label": "paarkee-Parque",
+      "pairs": 464,
+      "unique_yua": 425,
+      "unique_es": 285,
+      "variant_groups": 153,
+      "mean_len_yua": 6.21,
+      "mean_len_es": 6.62
+    },
+    {
+      "context_id": "COMMC0003",
+      "label": "otoch-Casa (acciones, ir y venir)",
+      "pairs": 554,
+      "unique_yua": 523,
+      "unique_es": 268,
+      "variant_groups": 144,
+      "mean_len_yua": 5.46,
+      "mean_len_es": 5.86
+    },
+    {
+      "context_id": "COMMC0004",
+      "label": "kool-Milpa",
+      "pairs": 459,
+      "unique_yua": 430,
+      "unique_es": 439,
+      "variant_groups": 169,
+      "mean_len_yua": 5.73,
+      "mean_len_es": 6.31
+    },
+    {
+      "context_id": "COMMC0005",
+      "label": "solaar-Solar",
+      "pairs": 454,
+      "unique_yua": 296,
+      "unique_es": 446,
+      "variant_groups": 32,
+      "mean_len_yua": 6.65,
+      "mean_len_es": 6.32
+    },
+    {
+      "context_id": "COMMC0006",
+      "label": "najilxook-Escuela",
+      "pairs": 936,
+      "unique_yua": 756,
+      "unique_es": 900,
+      "variant_groups": 332,
+      "mean_len_yua": 6.24,
+      "mean_len_es": 6.51
+    },
+    {
+      "context_id": "COMMC0007",
+      "label": "bixumaankiin-Clima y transcurso del día",
+      "pairs": 430,
+      "unique_yua": 395,
+      "unique_es": 318,
+      "variant_groups": 132,
+      "mean_len_yua": 4.76,
+      "mean_len_es": 5.13
+    },
+    {
+      "context_id": "COMMC0008",
+      "label": "kaaba-Nombre",
+      "pairs": 639,
+      "unique_yua": 527,
+      "unique_es": 489,
+      "variant_groups": 159,
+      "mean_len_yua": 4.43,
+      "mean_len_es": 5.47
+    },
+    {
+      "context_id": "COMMC0009",
+      "label": "jaab-Edad (años)",
+      "pairs": 316,
+      "unique_yua": 256,
+      "unique_es": 256,
+      "variant_groups": 124,
+      "mean_len_yua": 4.75,
+      "mean_len_es": 4.72
+    },
+    {
+      "context_id": "COMMC0010",
+      "label": "ujaabilakuxtal-Edad (años de vida)",
+      "pairs": 264,
+      "unique_yua": 235,
+      "unique_es": 221,
+      "variant_groups": 133,
+      "mean_len_yua": 4.86,
+      "mean_len_es": 4.68
+    },
+    {
+      "context_id": "COMMC0011",
+      "label": "patkaaba-Apodo",
+      "pairs": 508,
+      "unique_yua": 499,
+      "unique_es": 361,
+      "variant_groups": 124,
+      "mean_len_yua": 4.33,
+      "mean_len_es": 5.49
+    },
+    {
+      "context_id": "COMMC0012",
+      "label": "siijen-Nacimiento (lugar)",
+      "pairs": 237,
+      "unique_yua": 237,
+      "unique_es": 203,
+      "variant_groups": 103,
+      "mean_len_yua": 4.03,
+      "mean_len_es": 4.47
+    },
+    {
+      "context_id": "COMMC0013",
+      "label": "kiinkaaba-Cumpleaños",
+      "pairs": 206,
+      "unique_yua": 206,
+      "unique_es": 179,
+      "variant_groups": 94,
+      "mean_len_yua": 6.36,
+      "mean_len_es": 4.8
+    },
+    {
+      "context_id": "COMMC0014",
+      "label": "kaaj-Lugar y procedencia",
+      "pairs": 796,
+      "unique_yua": 779,
+      "unique_es": 608,
+      "variant_groups": 231,
+      "mean_len_yua": 4.82,
+      "mean_len_es": 5.8
+    },
+    {
+      "context_id": "COMMC0015",
+      "label": "kajakbal-Residencia (dónde vive)",
+      "pairs": 195,
+      "unique_yua": 195,
+      "unique_es": 166,
+      "variant_groups": 91,
+      "mean_len_yua": 3.94,
+      "mean_len_es": 4.52
+    },
+    {
+      "context_id": "COMMC0016",
+      "label": "tsokaanbeel-Estado civil (matrimonio)",
+      "pairs": 58,
+      "unique_yua": 56,
+      "unique_es": 44,
+      "variant_groups": 23,
+      "mean_len_yua": 4.88,
+      "mean_len_es": 3.98
+    },
+    {
+      "context_id": "COMMC0017",
+      "label": "jatsmaj-Estado civil (separación)",
+      "pairs": 53,
+      "unique_yua": 52,
+      "unique_es": 48,
+      "variant_groups": 36,
+      "mean_len_yua": 4.62,
+      "mean_len_es": 5.23
+    },
+    {
+      "context_id": "COMMC0018",
+      "label": "muulkajakbal-Convivencia (con quién vive)",
+      "pairs": 88,
+      "unique_yua": 60,
+      "unique_es": 83,
+      "variant_groups": 25,
+      "mean_len_yua": 4.94,
+      "mean_len_es": 4.22
+    },
+    {
+      "context_id": "COMMC0019",
+      "label": "tsiik-Cortesía y saludos",
+      "pairs": 57,
+      "unique_yua": 57,
+      "unique_es": 54,
+      "variant_groups": 53,
+      "mean_len_yua": 2.12,
+      "mean_len_es": 2.88
+    },
+    {
+      "context_id": "COMMC0020",
+      "label": "taanubin-Despedidas",
+      "pairs": 123,
+      "unique_yua": 122,
+      "unique_es": 104,
+      "variant_groups": 18,
+      "mean_len_yua": 3.93,
+      "mean_len_es": 3.94
+    },
+    {
+      "context_id": "COMMC0021",
+      "label": "tusbeel-Encargos y peticiones",
+      "pairs": 66,
+      "unique_yua": 64,
+      "unique_es": 58,
+      "variant_groups": 46,
+      "mean_len_yua": 7,
+      "mean_len_es": 5.5
+    },
+    {
+      "context_id": "COMMC0022",
+      "label": "laaktsil-Familia (parientes)",
+      "pairs": 2472,
+      "unique_yua": 2457,
+      "unique_es": 2233,
+      "variant_groups": 413,
+      "mean_len_yua": 4.32,
+      "mean_len_es": 4.12
+    },
+    {
+      "context_id": "COMMC0023",
+      "label": "meyaj-Trabajo y oficios",
+      "pairs": 232,
+      "unique_yua": 232,
+      "unique_es": 231,
+      "variant_groups": 107,
+      "mean_len_yua": 2.5,
+      "mean_len_es": 3.5
+    },
+    {
+      "context_id": "COMMC0024",
+      "label": "otoch-Casa (descripción)",
+      "pairs": 509,
+      "unique_yua": 492,
+      "unique_es": 168,
+      "variant_groups": 38,
+      "mean_len_yua": 4.3,
+      "mean_len_es": 4.98
+    },
+    {
+      "context_id": "COMMC0025",
+      "label": "xaman-Ubicación y puntos cardinales",
+      "pairs": 130,
+      "unique_yua": 129,
+      "unique_es": 118,
+      "variant_groups": 84,
+      "mean_len_yua": 2.66,
+      "mean_len_es": 3.22
+    },
+    {
+      "context_id": "COMMC0026",
+      "label": "kuxtalil-Costumbres culinarias cotidianas",
+      "pairs": 2228,
+      "unique_yua": 1815,
+      "unique_es": 1767,
+      "variant_groups": 388,
+      "mean_len_yua": 6.79,
+      "mean_len_es": 6.64
+    },
+    {
+      "context_id": "COMMC0027",
+      "label": "tsoolil-Descripción física",
+      "pairs": 270,
+      "unique_yua": 241,
+      "unique_es": 253,
+      "variant_groups": 115,
+      "mean_len_yua": 3.44,
+      "mean_len_es": 3.97
+    },
+    {
+      "context_id": "COMMC0028",
+      "label": "maan-Compras",
+      "pairs": 119,
+      "unique_yua": 118,
+      "unique_es": 116,
+      "variant_groups": 109,
+      "mean_len_yua": 6.17,
+      "mean_len_es": 6.18
+    },
+    {
+      "context_id": "COMMC0029",
+      "label": "xiimbal-Viajar y desplazamientos",
+      "pairs": 197,
+      "unique_yua": 196,
+      "unique_es": 188,
+      "variant_groups": 171,
+      "mean_len_yua": 6.59,
+      "mean_len_es": 6.8
+    },
+    {
+      "context_id": "COMMC0030",
+      "label": "alak-Mascotas y animales domésticos",
+      "pairs": 304,
+      "unique_yua": 304,
+      "unique_es": 292,
+      "variant_groups": 258,
+      "mean_len_yua": 6.37,
+      "mean_len_es": 5.94
+    },
+    {
+      "context_id": "COMMC0031",
+      "label": "balche-Fauna local",
+      "pairs": 480,
+      "unique_yua": 479,
+      "unique_es": 474,
+      "variant_groups": 432,
+      "mean_len_yua": 5.3,
+      "mean_len_es": 5.47
+    }
+  ]
+}

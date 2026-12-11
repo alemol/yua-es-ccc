@@ -1,0 +1,40 @@
+{
+  "best_epoch": 10,
+  "dev_chrf_mean_best": 81.89,
+  "test": {
+    "yua-es": {
+      "all": {
+        "n": 1370,
+        "chrf++": 83.24,
+        "bleu": 72.39
+      },
+      "template_seen": {
+        "n": 685,
+        "chrf++": 85.02,
+        "bleu": 72.92
+      },
+      "novel": {
+        "n": 685,
+        "chrf++": 81.49,
+        "bleu": 71.28
+      }
+    },
+    "es-yua": {
+      "all": {
+        "n": 1370,
+        "chrf++": 82.82,
+        "bleu": 70.43
+      },
+      "template_seen": {
+        "n": 685,
+        "chrf++": 87.41,
+        "bleu": 77.45
+      },
+      "novel": {
+        "n": 685,
+        "chrf++": 78.62,
+        "bleu": 63.51
+      }
+    }
+  }
+}

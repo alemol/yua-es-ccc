@@ -1,0 +1,644 @@
+Phrase_ID	YUA	ES
+s2t1kaaba_0001	In k'aaba'	Mi nombre
+s2t1kaaba_0002	In k'aaba'e'	Mi nombre es
+s2t1kaaba_0003	In k'aaba'e' María	Mi nombre es María
+s2t1kaaba_0004	In k'aaba'e' Luis	Mi nombre es Luis
+s2t1kaaba_0005	José in k'aaba'	José es mi nombre
+s2t1kaaba_0006	In k'aaba'e' José	Mi nombre es José
+s2t1kaaba_0007	Tene' in k'aaba'e'	Mi nombre es
+s2t1kaaba_0008	Teche' a k'aaba'e'	Tu nombre es
+s2t1kaaba_0009	Leti'e' u k'aaba'e'	Ella se llama
+s2t1kaaba_0010	Leti'e' u k'aaba'e'	Él se llama
+s2t1kaaba_0011	To'one' k k'aaba'e'	Nuestro nombre es
+s2t1kaaba_0012	To'one' in k'aaba'one'	Nuestro nombre es
+s2t1kaaba_0013	Te'exe' a k'aaba'exe'	Su nombre de ustedes es
+s2t1kaaba_0014	Leti'obe' u k'aaba'obe'	Ellas se llaman
+s2t1kaaba_0015	Leti'obe' u k'aaba'obe'	Ellos se llaman
+s2t1kaaba_0016	Bix a k'aaba'	Cómo te llamas?
+s2t1kaaba_0017	Bix u k'aaba'	Cómo se llama él?
+s2t1kaaba_0018	Bix u k'aaba'	Cómo se llama ella?
+s2t1kaaba_0019	Bix k k'aaba'	Cómo nos llamamos?
+s2t1kaaba_0020	Bix in k'aaba'on	Cómo nos llamamos?
+s2t1kaaba_0021	Bix a k'aaba'ex	Cómo se llaman ustedes?
+s2t1kaaba_0022	Bix u k'aaba'ob	Como se llaman ellas?
+s2t1kaaba_0023	Bix u k'aaba'ob	Cómo se llaman ellos?
+s2t1kaaba_0024	Tene' bix in k'aaba'	Yo cómo me llamo?
+s2t1kaaba_0025	Teche' bix a k'aaba'	Tú como te llamas?
+s2t1kaaba_0026	Leti'e' bix u k'aaba'	Él cómo se llama?
+s2t1kaaba_0027	Leti'e' bix u k'aaba'	Ella cómo se llama?
+s2t1kaaba_0028	To'one' bix k k'aaba'	Nosotros cómo nos llamamos?
+s2t1kaaba_0029	To'one' bix in k'aaba'on	Nosotros cómo nos llamamos?
+s2t1kaaba_0030	Te'exe' bix a k'aaba'ex	Ustedes cómo se llaman
+s2t1kaaba_0031	Leti'obe' bix u k'aaba'ob	Ellos cómo se llaman?
+s2t1kaaba_0032	Leti'obe' bix u k'aaba'ob	Ellas cómo se llaman?
+s2t1kaaba_0033	Máax in k'aaba'	Cómo me llamo?
+s2t1kaaba_0034	Máax a k'aaba'	Cómo te llamas?
+s2t1kaaba_0035	Máax u k'aaba'	Cómo se llama él?
+s2t1kaaba_0036	Máax u k'aaba'	Cómo se llama ella?
+s2t1kaaba_0037	Máax k k'aaba'	Cómo nos llamamos?
+s2t1kaaba_0038	Máax in k'aaba'on	Cómo nos llamamos?
+s2t1kaaba_0039	Máax a k'aaba'ex	Cómo se llaman ustedes?
+s2t1kaaba_0040	Máax u k'aaba'ob	Cómo se llaman ellos?
+s2t1kaaba_0041	Máax u k'aaba'ob	Cómo se llaman ellas?
+s2t1kaaba_0042	Máakalmáak a k'aaba'	Cuál es tu nombre?
+s2t1kaaba_0043	Máakalmáak u k'aaba'	Cuál es su nombre de él?
+s2t1kaaba_0044	Máakalmáak u k'aaba'	Cuál es su nombre de ella?
+s2t1kaaba_0045	Máakalmáak k k'aaba'	Cuál es nuestro nombre?
+s2t1kaaba_0046	Máakalmak in k'aaba'on	Cuál es nuestro nombre?
+s2t1kaaba_0047	Máakalmáak a k'aaba'ex	Cuál es su nombre de ustedes?
+s2t1kaaba_0048	Máakalmáak u k'aaba'ob	Cuál es su nombre de ellos
+s2t1kaaba_0049	Máakalmáak u k'aaba'ob	Cuál es su nombre de ellas?
+s2t1kaaba_0050	Bix u ts'íibta'al in k'aaba'	Cómo se escribe mi nombre?
+s2t1kaaba_0051	Bix u ts'íibta'al a k'aaba'	Cómo se escribe tu nombre?
+s2t1kaaba_0052	Bix u ts'íibta'al u k'aaba'	Cómo se escribe su nombre de él?
+s2t1kaaba_0053	Bix u ts'íibta'al u k'aaba'	Cómo se escribe su nombre de ella?
+s2t1kaaba_0054	Bix u ts'íibta'al k k'aaba'	Cómo se escribe nuestro nombre?
+s2t1kaaba_0055	Bix u ts'íibta'al in k'aaba'on	Cómo se escribe nuestro nombre?
+s2t1kaaba_0056	Bix u ts'íibta'al a k'aaba'ex	Cómo se escribe su nombre de ustedes?
+s2t1kaaba_0057	Bix u ts'íibta'al u k'aaba'ob	Cómo se llama su nombre de ellos?
+s2t1kaaba_0058	Bix u ts'íibta'al u k'aaba'ob	Cómo se llama su nombre de ellos?
+s2t1kaaba_0059	Bix u ts'íibta'al u k'aaba'ob	Cómo se escribe su nombre de ellas?
+s2t1kaaba_0060	Bix u ya'alik u k'aaba'	Cómo  dice su nombre ella?
+s2t1kaaba_0061	Bix u ya'alik u k'aaba'	Cómo  dice su nombre él?
+s2t1kaaba_0062	Bix a wa'alik a k'aaba'	Cómo pronuncias tu nombre?
+s2t1kaaba_0063	Bix a wa'alik a k'aaba'	Cómo dices tu nombre?
+s2t1kaaba_0064	Bix yanil in k'aaba'	Cómo está mi nombre?
+s2t1kaaba_0065	Bix yanil a k'aaba'	Cómo está tu nombre?
+s2t1kaaba_0066	Bix yanil u k'aaba'	Cómo está su nombre de ella?
+s2t1kaaba_0067	Bix yanil u k'aaba'	Cómo está su nombre de él?
+s2t1kaaba_0068	Bix yanil k k'aaba'	Cómo está nuestro nombre?
+s2t1kaaba_0069	Bix yanil in k'aaba'on	Cómo está nuestro nombre?
+s2t1kaaba_0070	Bix yanil a k'aaba'ex	Cómo está su nombre de ustedes?
+s2t1kaaba_0071	Bix yanil u k'aaba'ob	Cómo está su nombre de ellos?
+s2t1kaaba_0072	Bix yanil u k'aaba'ob	Cómo está su nombre de ellas?
+s2t1kaaba_0073	Bix je'el in kaxtik in k'aaba'e'	Cómo puedo encontrar mi nombre?
+s2t1kaaba_0074	Bix je'el a kaxtik a k'aaba'e'	Cómo puedes encontrar tu nombre?
+s2t1kaaba_0075	Bix je'el u kaxtik u k'aaba'e'	Cómo puede encontrar su nombre ella?
+s2t1kaaba_0076	Bix je'el u kaxtik u k'aaba'e'	Cómo puede encontrar su nombre él?
+s2t1kaaba_0077	Bix je'el k kaxtik k k'aaba'e'	Cómo podemos encontrar nuestro nombre?
+s2t1kaaba_0078	Bix je'el in kaxtiko'on in k'aaba'one'	Cómo podemos encontrar nuestro nombre?
+s2t1kaaba_0079	Bix je'el a kaxtik a k'aaba'exe'	Cómo pueden encontrar su nombre de ustedes?
+s2t1kaaba_0080	Bix je'el u kaxtik u k'aaba'obe'	Cómo pueden encontrar su nombre ellos?
+s2t1kaaba_0081	Bix je'el u kaxtik u k'aaba'obe'	Cómo pueden encontrar su nombre ellas?
+s2t1kaaba_0082	Ma' in k'aaba'i'	No es mi nombre
+s2t1kaaba_0083	Ma' a k'aabai'	No es tu nombre
+s2t1kaaba_0084	Ma' u k'aaba'i'	No es su nombre
+s2t1kaaba_0085	Ma' k k'aaba'i'	No es nuestro nombre
+s2t1kaaba_0086	Ma' in k'aaba'oni'	No es nuestro nombre
+s2t1kaaba_0087	Ma' a k'aaba'exi'	No es su nombre de ustedes
+s2t1kaaba_0088	Ma' u k'aaba'obi'	No es su nombre de ellos
+s2t1kaaba_0089	Ma' u k'aaba'obi'	No es su nombre de ellas
+s2t1kaaba_0090	Lelo' ma' in k'aaba'i	Ese no es mi nombre
+s2t1kaaba_0091	Lelo' ma' a k'aaba'i'	Ese no es tu nombre
+s2t1kaaba_0092	Lelo' ma' u k'aaba'i'	Ese no es su nombre
+s2t1kaaba_0093	Lelo' ma' k k'aaba'i'	Ese no es nuestro nombre
+s2t1kaaba_0094	Lelo' ma' in k'aaba'oni'	Ese no es nuestro nombre
+s2t1kaaba_0095	Lelo' ma' a k'aaba'exi'	Ese no es su nombre de ustedes
+s2t1kaaba_0096	Lelo' ma' u k'aaba'obi'	Ese no es su nombre de ellos
+s2t1kaaba_0097	Lelo' ma' u k'aaba'obi'	Ese no es su nombre de ellas
+s2t1kaaba_0098	Mix lelo' ma' in k'aaba'i'	Ni ese es mi nombre
+s2t1kaaba_0099	Mix lelo' ma' a k'aaba'i'	Ni ese es tu nombre
+s2t1kaaba_0100	Mix lelo' ma' u k'aaba'i'	Ni ese es su nombre de él
+s2t1kaaba_0101	Mix lelo' ma' u k'aaba'i'	Ni ese es su nombre de ella
+s2t1kaaba_0102	Mix lelo' ma' k k'aaba'i'	Ni ese es nuestro nombre
+s2t1kaaba_0103	Mix lelo' ma' in k'aaba'oni'	Ni ese es nuestro nombre
+s2t1kaaba_0104	Mix lelo' ma' a k'aaba'exi'	Ni ese es su nombre de ustedes
+s2t1kaaba_0105	Mix lelo' ma' u k'aaba'obi'	Ni ese es su nombre de ellos
+s2t1kaaba_0106	Mix lelo' ma' u k'aaba'obi'	Ni ese es su nombre de ellas
+s2t1kaaba_0107	Yaan wáaj a k'aaba'	Tienes nombre?
+s2t1kaaba_0108	Yaan wáaj in k'aaba'	Tengo nombre?
+s2t1kaaba_0109	Yaan wáaj u k'aaba'	Tiene nombre él?
+s2t1kaaba_0110	Yaan wáaj u k'aaba'	Tiene nombre ella?
+s2t1kaaba_0111	Yaan wáaj k k'aaba'	Tenemos nombre?
+s2t1kaaba_0112	Yaan wáaj in k'aaba'on	Tenemos nombre?
+s2t1kaaba_0113	Yaan wáaj a k'aaba'ex	Tienen nombre ustedes?
+s2t1kaaba_0114	Yaan wáaj u k'aaba'ob	Tienen nombre ellos?
+s2t1kaaba_0115	Yaan wáaj u k'aaba'ob	Tienen nombre ellas?
+s2t1kaaba_0116	Leti' wáaj le je'el a k'aaba'o'	Es ese tu nombre?
+s2t1kaaba_0117	Leti' wáaj le je'el in k'aaba'o'	Es ese mi nombre?
+s2t1kaaba_0118	Leti' wáaj le je'el u k'aaba'o'	Es ese su nombre de él?
+s2t1kaaba_0119	Leti' wáaj le je'el u k'aaba'o'	Es ese su nombre de ella?
+s2t1kaaba_0120	Leti' wáaj le je'el k k'aaba'o'	Es ese nuestro nombre?
+s2t1kaaba_0121	Leti' wáaj le je'el in k'aaba'ono'	Es ese nuestro nombre?
+s2t1kaaba_0122	Leti' wáaj le je'el a k'aaba'exo'	Es ese su nombre de ustedes?
+s2t1kaaba_0123	Leti' wáaj le je'el u k'aaba'obo'	Es ese su nombre de ellos?
+s2t1kaaba_0124	Leti' wáaj le je'el u k'aaba'obo'	Es ese su nombre de ellas?
+s2t1kaaba_0125	Ti' wáaj yaan a k'aaba'i'	Está tu nombre allí?
+s2t1kaaba_0126	Ti' wáaj yaan u k'aaba'i	Está su nombre allí?
+s2t1kaaba_0127	Ti' wáaj yaan  in k'aaba'i'	Está mi nombre allí?
+s2t1kaaba_0128	Ti' wáaj yaan  k k'aaba'i'	Está nuestro nombre allí?
+s2t1kaaba_0129	Ti' wáaj yaan  in k'aaba'oni'	Está nuestro nombre allí?
+s2t1kaaba_0130	Ti' wáaj yaan a k'aaba'exi'	Está su nombre de ustedes allí?
+s2t1kaaba_0131	Ti' wáaj yaan u k'aaba'obi'	Está su nombre de ellos allí?
+s2t1kaaba_0132	Ti' wáaj yaan u k'aaba'obi'	Está su nombre de ellas allí?
+s2t1kaaba_0133	Ma' a wa'alik u k'aaba'	No menciones su nombre
+s2t1kaaba_0134	Ma' in wa'alik u k'aaba'	No menciono su nombre
+s2t1kaaba_0135	Ma' u ya'alik u k'aaba'	No mencione él su nombre
+s2t1kaaba_0136	Ma' u ya'alik u k'aaba'	No mencione ella su nombre
+s2t1kaaba_0137	Ma' k a'alik u k'aaba'	No mencionemos su nombre
+s2t1kaaba_0138	Ma' a wa'alike'ex u k'aaba'	No mencionen ustedes su nombre
+s2t1kaaba_0139	Ma' u ya'aliko'ob u k'aaba'	No mencionen ellos su nombre
+s2t1kaaba_0140	Ma' u ya'aliko'ob u k'aaba'	No mencionen ellas su nombre
+s2t1kaaba_0141	A wojel wáaj bix in k'aaba'	Sabes cómo me llamo?
+s2t1kaaba_0142	A wojel wáaj bix u k'aaba'	Sabes cómo se llama él?
+s2t1kaaba_0143	A wojel wáaj bix u k'aaba'	Sabes cómo se llama ella?
+s2t1kaaba_0144	A wojel wáaj bix a k'aaba'	Sabes cómo te llamas?
+s2t1kaaba_0145	A wojel wáaj bix k k'aaba'	Sabes cómo nos llamamos?
+s2t1kaaba_0146	A wojel wáaj bix in k'aaba'on	Sabes cómo nos llamamos?
+s2t1kaaba_0147	A wojel wáaj bix a k'aaba'ex	Sabes cómo se llaman ustedes?
+s2t1kaaba_0148	A wojel wáaj bix u k'aaba'ob	Sabes cómo se llaman ellos?
+s2t1kaaba_0149	A wojel wáaj bix u k'aaba'ob	Sabes cómo se llaman ellas?
+s2t1kaaba_0150	Tene' in wojel wáaj bix u k'aaba'	Yo se cómo se llama?
+s2t1kaaba_0151	Teche' a wojel wáaj bix u k'aaba'	Tú sabes cómo se llama?
+s2t1kaaba_0152	Leti'e' u yojel wáaj bix u k'aaba'	Él sabe cómo se llama?
+s2t1kaaba_0153	Leti'e' u yojel wáaj bix u k'aaba'	Ella sabe cómo se llama?
+s2t1kaaba_0154	To'one' k ojel wáaj bix u k'aaba'	Nosotros sabemos cómo se llama?
+s2t1kaaba_0155	Te'exe' a wojele'ex wáaj bix u k'aaba'	Ustedes saben cómo se llama?
+s2t1kaaba_0156	Leti'obe' u yojelo'ob wáaj bix u k'aaba'	Ellas saben cómo se llama?
+s2t1kaaba_0157	Leti'obe' u yojelo'ob wáaj bix u k'aaba'	Ellas saben cómo se llama?
+s2t1kaaba_0158	Ma' in wojel bix in k'aaba'i'	No se cómo me llamo
+s2t1kaaba_0159	Ma' in wojel bix a k'aaba'i'	No sé como te llamas
+s2t1kaaba_0160	Ma' in wojel bix u k'aaba'i'	No sé como se llama él
+s2t1kaaba_0161	Ma' in wojel bix u k'aaba'i'	No sé como se llama ella
+s2t1kaaba_0162	Ma' in wojel bix k k'aaba'i'	No sé como nos llamamos
+s2t1kaaba_0163	Ma' in wojel bix in k'aaba'oni'	No sé como nos llamamos
+s2t1kaaba_0164	Ma' in wojel bix a k'aaba'exi'	No sé como se llaman ustedes
+s2t1kaaba_0165	Ma' in wojel bix u k'aaba'obi'	No sé como se llaman ellos
+s2t1kaaba_0166	Ma' in wojel bix u k'aaba'obi'	No sé como se llaman ellas
+s2t1kaaba_0167	Ma' u yojel bix in k'aaba'i'	No sabe cómo me llamo
+s2t1kaaba_0168	Ma' a wojel bix a k'aaba'i'	No sabes como te llamas
+s2t1kaaba_0169	Ma' u yojel bix u k'aaba'i'	No sabe como se llama él
+s2t1kaaba_0170	Ma' u yojel bix u k'aaba'i'	No sabe como se llama ella
+s2t1kaaba_0171	Ma' k ojel bix k k'aaba'i'	No sabemos como nos llamamos
+s2t1kaaba_0172	Ma' in wojelo'on bix in k'aaba'oni'	No sabemos como nos llamamos
+s2t1kaaba_0173	Ma' a wojele'ex bix a k'aaba'exi'	Ustedes no saben como se llaman
+s2t1kaaba_0174	Ma' u yojelo'ob bix u k'aaba'obi'	Ellos no saben como se llaman
+s2t1kaaba_0175	Ma' u yojelo'ob bix u k'aaba'obi'	Ellas no saben como se llaman
+s2t1kaaba_0176	Mina'an in k'aaba'	No tengo nombre
+s2t1kaaba_0177	Mina'an a k'aaba'	No tienes nombre
+s2t1kaaba_0178	Mina'an u k'aaba'	No tiene nombre él
+s2t1kaaba_0179	Mina'an u k'aaba'	No tiene nombre ella
+s2t1kaaba_0180	Mina'an k k'aaba'	No tenemos nombre
+s2t1kaaba_0181	Mina'an in k'aaba'on	No tenemos nombre
+s2t1kaaba_0182	Mina'an a k'aaba'ex	Ustedes no tienen nombre
+s2t1kaaba_0183	Mina'an u k'aaba'ob	Ellos no tienen nombre
+s2t1kaaba_0184	Mina'an u k'aaba'ob	Ellas no tienen nombre
+s2t1kaaba_0185	Mina'an in k'aaba'i'	No está mi nombre
+s2t1kaaba_0186	Mina'an a k'aaba'i'	No está tu nombre
+s2t1kaaba_0187	Mina'an u k'aaba'i'	No está su nombre de ella
+s2t1kaaba_0188	Mina'an u k'aaba'i'	No está su nombre de él
+s2t1kaaba_0189	Mina'an k k'aaba'i'	No está nuestro nombre
+s2t1kaaba_0190	Mina'an in k'aaba'oni'	No está nuestro nombre
+s2t1kaaba_0191	Mina'an a k'aaba'exi'	No está su nombre de ustedes
+s2t1kaaba_0192	Mina'an u k'aaba'obi'	No está su nombre de ellos
+s2t1kaaba_0193	Mina'an u k'aaba'obi'	No está su nombre de ellas
+s2t1kaaba_0194	In k'aaba'e' José	Mi nombre es José
+s2t1kaaba_0195	A k'aaba'e' José	Tu nombre es José
+s2t1kaaba_0196	U k'aaba'e' José	Su nombre es José
+s2t1kaaba_0197	K k'aaba'e' José	Nuestro nombre es José
+s2t1kaaba_0198	In k'aaba'one' José	Nuestro nombre es José
+s2t1kaaba_0199	A k'aaba'exe' José	Su nombre de ustedes es José
+s2t1kaaba_0200	U k'aaba'obe' José	Su nombre de ellos es José
+s2t1kaaba_0201	José in k'aaba'	Me llamo José
+s2t1kaaba_0202	José a k'aaba'	Te llamas José
+s2t1kaaba_0203	José u k'aaba'	Él se llama José
+s2t1kaaba_0204	José k k'aaba'	Nos llamamos José
+s2t1kaaba_0205	José in k'aaba'on	Nos llamamos José
+s2t1kaaba_0206	José a k'aaba'ex	Ustedes se llaman José
+s2t1kaaba_0207	José u k'aaba'ob	Ellos se llaman José
+s2t1kaaba_0208	Tene' in k'aaba'e' María	Yo me llamo María
+s2t1kaaba_0209	Teche' a k'aaba'e' María	Tú te llamas María
+s2t1kaaba_0210	Leti'e' u k'aaba'e' María	Ella se llama María
+s2t1kaaba_0211	To'one' k k'aaba'e' María	Nosotros nos llamamos María
+s2t1kaaba_0212	To'one' in k'aaba'one' María	Nosotros nos llamamos María
+s2t1kaaba_0213	Te'exe' a k'aaba'exe' María	Ustedes se llaman María
+s2t1kaaba_0214	Leti'obe' u k'aaba'obe' María	Ellas se llaman María
+s2t1kaaba_0215	José in k'aaba' teen	Yo me llamo José
+s2t1kaaba_0216	José a k'aaba' teech	Tú te llamas José
+s2t1kaaba_0217	José u k'aaba' leti'	Ellos se llaman José
+s2t1kaaba_0218	José k k'aaba' to'on	Nosotros nos lllamamos José
+s2t1kaaba_0219	José in k'aaba'on to'on	Nosotros nos llamamos José
+s2t1kaaba_0220	José a k'aaba'ex te'ex	Ustedes se llaman José
+s2t1kaaba_0221	José u k'aaba'ob leti'ob	Ellos se llaman José
+s2t1kaaba_0222	Kóom in k'aaba'	Mi nombre es corto
+s2t1kaaba_0223	Kóom a k'aaba'	Tu nombre es corto
+s2t1kaaba_0224	Kóom u k'aaba'	Su nombre es corto
+s2t1kaaba_0225	Kóom k k'aaba'	Nuestro nombre es corto
+s2t1kaaba_0226	Kóom in k'aaba'on	Nuestro nombre es corto
+s2t1kaaba_0227	Kóom a k'aaba'ex	Su nombre de ustedes es corto
+s2t1kaaba_0228	Kóom u k'aaba'ob	Su nombre de ellos es corto
+s2t1kaaba_0229	Kóom u k'aaba'ob	Su nombre de ellas es corto
+s2t1kaaba_0230	In k'aaba'e' jach kóom	Mi nombre es muy corto
+s2t1kaaba_0231	A k'aaba'e' jach kóom	Tu nombre es muy corto
+s2t1kaaba_0232	U k'aaba'e' jach kóom	Su nombre es muy corto
+s2t1kaaba_0233	K k'aaba'e' jach kóom	Nuestro nombre es muy corto
+s2t1kaaba_0234	In k'aaba'one' jach kóom	Nuestro nombre es muy corto
+s2t1kaaba_0235	A k'aaba'exe' jach kóom	Su nombre de ustedes es muy corto
+s2t1kaaba_0236	U k'aaba'obe' jach kóom	Su nombre de ellos es muy corto
+s2t1kaaba_0237	U k'aaba'obe' jach kóom	Su nombre de ellas es muy corto
+s2t1kaaba_0238	Ba'axten kóom in k'aaba'	Porqué mi nombre es corto?
+s2t1kaaba_0239	Ba'axten kóom a k'aaba'	Porqué tu nombre es corto?
+s2t1kaaba_0240	Ba'axten kóom u k'aaba'	Porqué su nombre es corto?
+s2t1kaaba_0241	Ba'axten kóom k k'aaba'	Porqué nuestro nombre es corto?
+s2t1kaaba_0242	Ba'axten kóom in k'aaba'on	Porqué nuestro nombre es corto?
+s2t1kaaba_0243	Ba'axten kóom a k'aaba'ex	Porqué su nombre de ustedes es corto?
+s2t1kaaba_0244	Ba'axten kóom u k'aaba'ob	Porqué su nombre de ellos es corto?
+s2t1kaaba_0245	Ba'axten kóom u k'aaba'ob	Porqué su nombre de ellas es corto?
+s2t1kaaba_0246	Jaaj kóom in k'aaba'	Sí, mi nombre es corto
+s2t1kaaba_0247	Jaaj kóom a k'aaba'	Sí, tu nombre es corto
+s2t1kaaba_0248	Jaaj kóom u k'aaba'	Sí, su nombre es corto
+s2t1kaaba_0249	Jaaj kóom k k'aaba'	Sí, nuestro nombre es corto
+s2t1kaaba_0250	Jaaj kóom in k'aaba'on	Sí, nuestro nombre es corto
+s2t1kaaba_0251	Jaaj kóom a k'aaba'ex	Sí, su nombre de ustedes es corto
+s2t1kaaba_0252	Jaaj kóom u k'aaba'ob	Sí, su nombre de ellos es corto
+s2t1kaaba_0253	Jaaj kóom u k'aaba'ob	Sí su nombre de ellas es corto
+s2t1kaaba_0254	Tene' kóom in k'aaba'	Mi nombre es corto
+s2t1kaaba_0255	Teche' kóom a k'aaba'	Tu nombre es corto
+s2t1kaaba_0256	Leti'e' kóom u k'aaba'	Su nombre de él es corto
+s2t1kaaba_0257	Leti'e' kóom u k'aaba'	Su nombre de ella es corto
+s2t1kaaba_0258	To'one' kóom k k'aaba'	Nuestro nombre es corto
+s2t1kaaba_0259	To'one' kóom in k'aaba'on	Nuestro nombre es corto
+s2t1kaaba_0260	Te'exe' kóom a k'aaba'ex	Su nombre de ustedes es corto
+s2t1kaaba_0261	Leti'obe' kóom u k'aaba'ob	Su nombre de ellos es corto
+s2t1kaaba_0262	Leti'obe' kóom u k'aaba'ob	Su nombre de ellas es corto
+s2t1kaaba_0263	Tumen kóom in k'aaba'	Porque mi nombre es corto
+s2t1kaaba_0264	Tumen kóom a k'aaba'	Porque tu nombre es corto
+s2t1kaaba_0265	Tumen kóom u k'aaba'	Porque su nombre de él es corto
+s2t1kaaba_0266	Tumen kóom u k'aaba'	Porque su nombre de ella es corto
+s2t1kaaba_0267	Tumen kóom k k'aaba'	Porque nuestro nombre es corto
+s2t1kaaba_0268	Tumen kóom in k'aaba'on	Porque nuestro nombre es corto
+s2t1kaaba_0269	Tumen kóom a k'aaba'ex	Porque su nombre de ustedes es corto
+s2t1kaaba_0270	Tumen kóom u k'aaba'ob	Porque su nombre de ellas es corto
+s2t1kaaba_0271	Tumen kóom u k'aaba'ob	Porque su nombre de ellos es corto
+s2t1kaaba_0272	Kóom wáaj in k'aaba'	Mi nombre es corto?
+s2t1kaaba_0273	Kóom wáaj a k'aaba'	Tu nombre es corto?
+s2t1kaaba_0274	Kóom wáaj u k'aaba'	Su nombre de él es corto?
+s2t1kaaba_0275	Kóom wáaj u k'aaba'	Su nombre de ella es corto?
+s2t1kaaba_0276	Kóom wáaj k k'aaba'	Nuestro nombre es corto?
+s2t1kaaba_0277	Kóom wáaj in k'aaba'on	Nuestro nombre es corto?
+s2t1kaaba_0278	Kóom wáaj a k'aaba'ex	Su nombre de ustedes es corto?
+s2t1kaaba_0279	Kóom wáaj u k'aaba'ob	Su nombre de ellos es corto?
+s2t1kaaba_0280	Kóom wáaj u k'aaba'ob	Su nombre de ellas es corto?
+s2t1kaaba_0281	Míin kóom in k'aaba'	A lo mejor mi nombre es corto
+s2t1kaaba_0282	Míin kóom a k'aaba'	A lo mejor tu nombre es corto
+s2t1kaaba_0283	Míin kóom u k'aaba'	A lo mejor su nombre de él es corto
+s2t1kaaba_0284	Míin kóom u k'aaba'	A lo mejor su nombre de él es corto
+s2t1kaaba_0285	Míin kóom k k'aaba'	A lo mejor nuestro nombre es corto
+s2t1kaaba_0286	Míin kóom in k'aaba'on	A lo mejor nuestro nombre es corto
+s2t1kaaba_0287	Míin kóom a k'aaba'ex	A lo mejor su nombre de ustedes es corto
+s2t1kaaba_0288	Míin kóom u k'aaba'ob	A lo mejor su nombre de ellos es corto
+s2t1kaaba_0289	Míin kóom u k'aaba'ob	A lo mejor su nombre de ellas es corto
+s2t1kaaba_0290	Ma' xaane' kóom in k'aaba'	A lo mejor mi nombre es corto
+s2t1kaaba_0291	Ma' xaane' kóom a k'aaba'	A lo mejor tu nombre es corto
+s2t1kaaba_0292	Ma' xaane' kóom u k'aaba'	A lo mejor su nombre de él es corto
+s2t1kaaba_0293	Ma' xaane' kóom u k'aaba'	A lo mejor su nombre de ella es corto
+s2t1kaaba_0294	Ma' xaane' kóom k k'aaba'	A lo mejor nuestro nombre es corto
+s2t1kaaba_0295	Ma' xaane' kóom in k'aaba'on	A lo mejor nuestro nombre es corto
+s2t1kaaba_0296	Ma' xaane' kóom a k'aaba'ex	A lo mejor su nombre de ustedes es corto
+s2t1kaaba_0297	Ma' xaane' kóom u k'aaba'ob	A lo mejor su nombre de ellos es corto
+s2t1kaaba_0298	Ma' xaane' kóom u k'aaba'ob	A lo mejor su nombre de ellas es corto
+s2t1kaaba_0299	Tene' kóom wáaj in k'aaba'	Mi nombre es corto?
+s2t1kaaba_0300	Teche' kóom´wáaj a k'aaba'	Tu nombre es corto?
+s2t1kaaba_0301	Leti'e' kóom wáaj u k'aaba'	Su nombre de él es corto?
+s2t1kaaba_0302	Leti'e' kóom wáaj u k'aaba'	Su nombre de ella es corto?
+s2t1kaaba_0303	To'one' kóom wáaj k k'aaba'	Nuestro nombre es corto?
+s2t1kaaba_0304	To'one' kóom wáaj in k'aaba'on	Nuestro nombre es corto?
+s2t1kaaba_0305	Te'exe' kóom wáaj a k'aaba'ex	Su nombre de ustedes es corto?
+s2t1kaaba_0306	Leti'obe' kóom wáaj u k'aaba'ob	Su nombre de ellos es corto?
+s2t1kaaba_0307	Leti'obe' kóom wáaj u k'aaba'ob	Su nombre de ellas es corto?
+s2t1kaaba_0308	Jach kóom u k'aaba' in kiik	Su nombre de mi hermana es corto?
+s2t1kaaba_0309	Jach kóom u k'aaba' a kiik	Su nombre de tu hermana es corto?
+s2t1kaaba_0310	Jach kóom u k'aaba' u kiik	Su nombre de su hermana es corto?
+s2t1kaaba_0311	Jach kóom u k'aaba' k kiik	Su nombre de nuestro hermana es corto?
+s2t1kaaba_0312	Jach kóom u k'aaba' in kiiko'on	Su nombre de nuestro hermana es corto?
+s2t1kaaba_0313	Jach kóom u k'aaba' a kiike'ex	Su nombre de su hermana de ustedes es corto?
+s2t1kaaba_0314	Jach kóom u k'aaba' u kiiko'ob	Su nombre de su hermana de ellos es corto?
+s2t1kaaba_0315	Jach kóom u k'aaba' u kiiko'ob	Su nombre de su hermana de ellas es corto?
+s2t1kaaba_0316	Tene' jats'uts in k'aaba'	Mi nombre es bonito
+s2t1kaaba_0317	Teche' jats'uts a k'aaba'	Tu nombre es bonito
+s2t1kaaba_0318	Leti'e' jats'uts u k'aaba'	Su nombre de él es bonito
+s2t1kaaba_0319	Leti'e' jats'uts u k'aaba'	Su nombre de ella es bonito
+s2t1kaaba_0320	To'one' jats'uts k k'aaba'	Nuestro nombre es bonito
+s2t1kaaba_0321	To'one' jats'uts in k'aaba'on	Nuestro nombre es bonito
+s2t1kaaba_0322	Te'exe' jats'uts a k'aaba'ex	Su nombre de ustedes es bonito
+s2t1kaaba_0323	Leti'obe' jats'uts u k'aaba'ob	Su nombre de ellos es bonito
+s2t1kaaba_0324	Leti'obe' jats'uts u k'aaba'ob	Su nombre de ellas es bonito
+s2t1kaaba_0325	Jats'uts in k'aaba'	Mi nombre es bonito
+s2t1kaaba_0326	Jats'uts a k'aaba'	Tu nombre es bonito
+s2t1kaaba_0327	Jats'uts u k'aaba'	Su nombre de él es bonito
+s2t1kaaba_0328	Jats'uts u k'aaba'	Su nombre de ella es bonito
+s2t1kaaba_0329	Jats'uts k k'aaba'	Nuestro nombre es bonito
+s2t1kaaba_0330	Jats'uts in k'aaba'on	Nuestro nombre es bonito
+s2t1kaaba_0331	Jats'uts a k'aaba'ex	Su nombre de ustedes es bonito
+s2t1kaaba_0332	Jats'uts u k'aaba'ob	Su nombre de ellos es bonito
+s2t1kaaba_0333	Jats'uts u k'aaba'ob	Su nombre de ellas es bonito
+s2t1kaaba_0334	Tene' jats'uts wáaj in k'aaba'	Mi nombre es bonito?
+s2t1kaaba_0335	Teche' jats'uts wáaj a k'aaba'	Tu nombre es bonito?
+s2t1kaaba_0336	Leti'e' jats'uts wáaj u k'aaba'	Su nombre de él es bonito?
+s2t1kaaba_0337	Leti'e' jats'uts wáaj u k'aaba'	Su nombre de ella es bonito?
+s2t1kaaba_0338	To'one' jats'uts wáaj k k'aaba'	Nuestro nombre es bonito?
+s2t1kaaba_0339	To'one' jats'uts wáaj in k'aaba'on	Nuestro nombre es bonito?
+s2t1kaaba_0340	Te'exe' jats'uts wáaj a k'aaba'ex	Su nombre de ustedes es bonito?
+s2t1kaaba_0341	Leti'obe' jats'uts wáaj u k'aaba'ob	Su nombre de ellos es bonito?
+s2t1kaaba_0342	Leti'obe' jats'uts wáaj u k'aaba'ob	Su nombre de ellas es bonito?
+s2t1kaaba_0343	Ma' jats'uts in k'aaba'i'	Mi nombre no es bonito
+s2t1kaaba_0344	Ma' jats'uts a k'aaba'i'	Tu nombre no es bonito
+s2t1kaaba_0345	Ma' jats'uts u k'aaba'i'	Su nombre no es bonito
+s2t1kaaba_0346	Ma' jats'uts k k'aaba'i'	Nuestro nombre no es bonito
+s2t1kaaba_0347	Ma' jats'uts in k'aaba'oni'	Nuestro nombre no es bonito
+s2t1kaaba_0348	Ma' jats'uts a k'aaba'exi'	Su nombre de ustedes no es bonito
+s2t1kaaba_0349	Ma' jats'uts u k'aaba'obi'	Su nombre de ellos no es bonito
+s2t1kaaba_0350	Ma' jats'uts u k'aaba'obi'	Su nombre de ellas no es bonito
+s2t1kaaba_0351	Tene' ma' jats'uts in k'aaba'i'	Mi nombre no es bonito
+s2t1kaaba_0352	Teche' ma' jats'uts a k'aaba'i'	Tu nombre no es bonito
+s2t1kaaba_0353	Leti'e' ma' jats'uts u k'aaba'i'	Su nombre de él no es bonito
+s2t1kaaba_0354	Leti'e' ma' jats'uts u k'aaba'i'	Su nombre de ella no es bonito
+s2t1kaaba_0355	To'one' ma' jats'uts k k'aaba'i'	Nuestro nombre no es bonito
+s2t1kaaba_0356	To'one' ma' jats'uts in k'aaba'oni'	Nuestro nombre no es bonito
+s2t1kaaba_0357	Te'exe' ma' jats'uts a k'aaba'exi'	Su nombre de ustedes no es bonito
+s2t1kaaba_0358	Leti'obe' ma' jats'ut u k'aaba'obi'	Su nombre de ellos no es bonito
+s2t1kaaba_0359	Leti'obe' ma' jats'ut u k'aaba'obi'	Su nombre de ellas no es bonito
+s2t1kaaba_0360	Jach táaj jats'uts in k'aaba'	Mi nombre es demasiado bonito
+s2t1kaaba_0361	jach táaj jats'uts a k'aaba'	Tu nombre es demasiado bonito
+s2t1kaaba_0362	jach táaj jats'uts u k'aaba'	Su nombre es demasiado bonito
+s2t1kaaba_0363	Jach táaj jats'uts k k'aaba'	Nuestro nombre es demasiado bonito
+s2t1kaaba_0364	Jach táaj jats'uts in k'aaba'on	Nuestro nombre es demasiado bonito
+s2t1kaaba_0365	Jach táaj jats'uts a k'aaba'ex	Su nombre de ustedes es demasiado bonito
+s2t1kaaba_0366	Jach táaj jats'uts u k'aaba'ob	Su nombre de ellos es demasiado bonito
+s2t1kaaba_0367	Jach táaj jats'uts u k'aaba'ob	Su nombre de ellas es demasiado bonito
+s2t1kaaba_0368	Mix jats'uts in k'aaba'i'	Mi nombre ni es bonito
+s2t1kaaba_0369	Mix jats'uts a k'aaba'i'	Tu nombre ni es bonito
+s2t1kaaba_0370	Mix jats'uts u k'aaba'i'	Su nombre ni es bonito
+s2t1kaaba_0371	Mix jats'uts k k'aaba'i'	Nuestro nombre ni es bonito
+s2t1kaaba_0372	Mix jats'uts in k'aaba'oni'	Nuestro nombre ni es bonito
+s2t1kaaba_0373	Mix jats'uts a k'aaba'exi'	Su nombre de ustedes ni es bonito
+s2t1kaaba_0374	Mix jats'uts u k'aaba'obi'	Su nombre de ellos ni es bonito
+s2t1kaaba_0375	Mix jats'uts u k'aaba'obi'	Su nombre de ellas ni es bonito
+s2t1kaaba_0376	Míin mix jats'uts in k'aaba'i'	A lo mejor mi nombre ni es bonito
+s2t1kaaba_0377	Míin mix jats'uts a k'aaba'i'	A lo mejor mi nombre ni es bonito
+s2t1kaaba_0378	Míin mix jats'uts u k'aaba'i'	A lo mejor su nombre ni es bonito
+s2t1kaaba_0379	Míin mix jats'uts k k'aaba'i'	A lo mejor nuestro nombre ni es bonito
+s2t1kaaba_0380	Míin mix jats'uts in k'aaba'oni'	A lo mejor nuestro nombre ni es bonito
+s2t1kaaba_0381	Míin mix jats'uts a k'aaba'exi'	A lo mejor su nombre de ustedes ni es bonito
+s2t1kaaba_0382	Míin mix jats'uts u k'aaba'obi'	A lo mejor su nombre de ellos ni es bonito
+s2t1kaaba_0383	Míin mix jats'uts u k'aaba'obi'	A lo mejor su nombre de ellas ni es bonito
+s2t1kaaba_0384	Jach ma' jats'uts in k'aaba'i'	Mi nombre no es muy bonito
+s2t1kaaba_0385	Jach ma' jats'uts a k'aaba'i'	Tu nombre no es muy bonito
+s2t1kaaba_0386	Jach ma' jats'uts u k'aaba'i'	Su nombre no es muy bonito
+s2t1kaaba_0387	Jach ma' jats'uts k k'aaba'i'	Nuestro nombre no es muy bonito
+s2t1kaaba_0388	Jach ma' jats'uts in k'aaba'oni'	Nuestro nombre no es muy bonito
+s2t1kaaba_0389	Jach ma' jats'uts a k'aaba'exi'	Su nombre de ustedes no es muy bonito
+s2t1kaaba_0390	Jach ma' jats'uts u k'aaba'obi'	Su nombre de ellos no es muy bonito
+s2t1kaaba_0391	Jach ma' jats'uts u k'aaba'obi'	Su nombre de ellas no es muy bonito
+s2t1kaaba_0392	Chowak in k'aaba'	Mi nombre es largo
+s2t1kaaba_0393	Chowak a k'aaba'	Tu nombre es largo
+s2t1kaaba_0394	Chowak u k'aaba'	Su nombre es largo
+s2t1kaaba_0395	Chowak k k'aaba'	Nuestro nombre es largo
+s2t1kaaba_0396	Chowak in k'aaba'on	Nuestro nombre es largo
+s2t1kaaba_0397	Chowak a k'aaba'ex	Su nombre de ustedes es largo
+s2t1kaaba_0398	Chowak u k'aaba'ob	Su nombre de ellos es largo
+s2t1kaaba_0399	Chowak u k'aaba'ob	Su nombre de ellas es largo
+s2t1kaaba_0400	In k'aaba'e' jach chowak	Mi nombre es muy largo
+s2t1kaaba_0401	A k'aaba'e' jach chowak	Tu nombre es muy largo
+s2t1kaaba_0402	U k'aaba'e' jach chowak	Su nombre es muy largo
+s2t1kaaba_0403	K k'aaba'e' jach chowak	Nuestro nombre es muy largo
+s2t1kaaba_0404	In k'aaba'one' jach chowak	Nuestro nombre es muy largo
+s2t1kaaba_0405	A k'aaba'exe' jach chowak	Su nombre de ustedes es muy largo
+s2t1kaaba_0406	U k'aaba'obe' jach chowak	Su nombre de ellos es muy largo
+s2t1kaaba_0407	U k'aaba'obe' jach chowak	Su nombre de ellas es muy largo
+s2t1kaaba_0408	Ba'axten chowak in k'aaba'	Porqué mi nombre es largo?
+s2t1kaaba_0409	Ba'axten chowak a k'aaba'	Porqué tu nombre es largo?
+s2t1kaaba_0410	Ba'axten chowak u k'aaba'	Porqué su nombre es largo?
+s2t1kaaba_0411	Ba'axten chowak k k'aaba'	Porqué nuestro nombre es largo?
+s2t1kaaba_0412	Ba'axten chowak in k'aaba'on	Porqué nuestro nombre es largo?
+s2t1kaaba_0413	Ba'axten chowak a k'aaba'ex	Porqué su nombre de ustedes es largo?
+s2t1kaaba_0414	Ba'axten chowak u k'aaba'ob	Porqué su nombre de ellas es largo?
+s2t1kaaba_0415	Ba'axten chowak u k'aaba'ob	Porqué su nombre de ellos es largo?
+s2t1kaaba_0416	Jaaj chowak in k'aaba'	Sí, mi nombre es largo
+s2t1kaaba_0417	Jaaj chowak a k'aaba'	Sí, tu nombre es largo
+s2t1kaaba_0418	Jaaj chowak u k'aaba'	Sí, su nombre es largo
+s2t1kaaba_0419	Jaaj chowak k k'aaba'	Sí, nuestro nombre es largo
+s2t1kaaba_0420	Jaaj chowak in k'aaba'on	Sí, nuestro nombre es largo
+s2t1kaaba_0421	Jaaj chowak a k'aaba'ex	Sí, su nombre de ustedes es largo
+s2t1kaaba_0422	Jaaj chowak u k'aaba'ob	Sí, su nombre de ellos es largo
+s2t1kaaba_0423	Jaaj chowak u k'aaba'ob	Sí su nombre de ellas es largo
+s2t1kaaba_0424	Tene'chowak in k'aaba'	Mi nombre es largo
+s2t1kaaba_0425	Teche' chowak a k'aaba'	Tu nombre es largo
+s2t1kaaba_0426	Leti'e' chowak u k'aaba'	Su nombre de él es largo
+s2t1kaaba_0427	Leti'e' chowak u k'aaba'	Su nombre de ella es largo
+s2t1kaaba_0428	To'one' chowak k k'aaba'	Nuestro nombre es largo
+s2t1kaaba_0429	To'one' chowak in k'aaba'on	Nuestro nombre es largo
+s2t1kaaba_0430	Te'exe' chowak a k'aaba'ex	Su nombre de ustedes es largo
+s2t1kaaba_0431	Leti'obe' chowak u k'aaba'ob	Su nombre de ellos es largo
+s2t1kaaba_0432	Leti'obe' chowak u k'aaba'ob	Su nombre de ellas es largo
+s2t1kaaba_0433	Tumen chowak in k'aaba'	Porque mi nombre es largo
+s2t1kaaba_0434	Tumen chowak a k'aaba'	Porque tu nombre es largo
+s2t1kaaba_0435	Tumen chowak u k'aaba'	Porque su nombre de él es largo
+s2t1kaaba_0436	Tumen chowak u k'aaba'	Porque su nombre de ella es largo
+s2t1kaaba_0437	Tumen chowak k k'aaba'	Porque nuestro nombre es largo
+s2t1kaaba_0438	Tumen chowak in k'aaba'on	Porque nuestro nombre es largo
+s2t1kaaba_0439	Tumen chowak a k'aaba'ex	Porque su nombre de ustedes es largo
+s2t1kaaba_0440	Tumen chowak u k'aaba'ob	Porque su nombre de ellos es largo
+s2t1kaaba_0441	Tumen chowak u k'aaba'ob	Porque su nombre de ellas es largo
+s2t1kaaba_0442	Chowak wáaj in k'aaba'	Mi nombre es largo?
+s2t1kaaba_0443	Chowak wáaj a k'aaba'	Tu nombre es largo?
+s2t1kaaba_0444	Chowak wáaj u k'aaba'	Su nombre de él es largo?
+s2t1kaaba_0445	Chowak wáaj u k'aaba'	Su nombre de ella es largo?
+s2t1kaaba_0446	Chowak wáaj k k'aaba'	Nuestro nombre es largo?
+s2t1kaaba_0447	Chowak wáaj in k'aaba'on	Nuestro nombre es largo?
+s2t1kaaba_0448	Chowak wáaj a k'aaba'ex	Su nombre de ustedes es largo?
+s2t1kaaba_0449	Chowak wáaj u k'aaba'ob	Su nombre de ellos es largo?
+s2t1kaaba_0450	Chowak wáaj u k'aaba'ob	Su nombre de ellas es largo?
+s2t1kaaba_0451	Míin chowak in k'aaba'	A lo mejor mi nombre es largo
+s2t1kaaba_0452	Míin chowak a k'aaba'	A lo mejor tu nombre es largo
+s2t1kaaba_0453	Míin chowak u k'aaba'	A lo mejor su nombre de él es largo
+s2t1kaaba_0454	Míin chowak u k'aaba'	A lo mejor su nombre de ella es largo
+s2t1kaaba_0455	Míin chowak k k'aaba'	A lo mejor nuestro nombre es largo
+s2t1kaaba_0456	Míin chowak in k'aaba'on	A lo mejor nuestro nombre es largo
+s2t1kaaba_0457	Míin chowak a k'aaba'ex	A lo mejor su nombre de ustedes es largo
+s2t1kaaba_0458	Míin chowak u k'aaba'ob	A lo mejor su nombre de ellos es largo
+s2t1kaaba_0459	Míin chowak u k'aaba'ob	A lo mejor su nombre de ellas es largo
+s2t1kaaba_0460	Ma' xaane' chowak in k'aaba'	A lo mejor mi nombre es largo
+s2t1kaaba_0461	Ma' xaane' chowak a k'aaba'	A lo mejor tu nombre es largo
+s2t1kaaba_0462	Ma' xaane' chowak u k'aaba'	A lo mejor su nombre de él es largo
+s2t1kaaba_0463	Ma' xaane' chowak u k'aaba'	A lo mejor su nombre de ella es largo
+s2t1kaaba_0464	Ma' xaane' chowak k k'aaba'	A lo mejor nuestro nombre es largo
+s2t1kaaba_0465	Ma' xaane' chowak in k'aaba'on	A lo mejor nuestro nombre es largo
+s2t1kaaba_0466	Ma' xaane' chowak a k'aaba'ex	A lo mejor su nombre de ustedes es largo
+s2t1kaaba_0467	Ma' xaane' chowak u k'aaba'ob	A lo mejor su nombre de ellos es largo
+s2t1kaaba_0468	Ma' xaane' chowak u k'aaba'ob	A lo mejor su nombre de ellas es largo
+s2t1kaaba_0469	Tene' chowak wáaj in k'aaba'	Mi nombre es largo?
+s2t1kaaba_0470	Teche' chowak wáaj a k'aaba'	Tu nombre es largo?
+s2t1kaaba_0471	Leti'e' chowak wáaj u k'aaba'	Su nombre de él es largo?
+s2t1kaaba_0472	Leti'e' chowak wáaj u k'aaba'	Su nombre de ella es largo?
+s2t1kaaba_0473	To'one' chowak wáaj k k'aaba'	Nuestro nombre es largo?
+s2t1kaaba_0474	To'one' chowak wáaj in k'aaba'on	Nuestro nombre es largo?
+s2t1kaaba_0475	Te'exe' chowak wáaj a k'aaba'ex	Su nombre de ustedes es largo?
+s2t1kaaba_0476	Leti'obe' chowak wáaj u k'aaba'ob	Su nombre de ellos es largo?
+s2t1kaaba_0477	Leti'obe' chowak wáaj u k'aaba'ob	Su nombre de ellas es largo?
+s2t1kaaba_0478	Jach chowak u k'aaba' in kiik	Su nombre de mi hermana es largo?
+s2t1kaaba_0479	Jach chowak u k'aaba' a kiik	Su nombre de tu hermana es largo?
+s2t1kaaba_0480	Jach chowak u k'aaba' u kiik	Su nombre de su hermana es largo?
+s2t1kaaba_0481	Jach chowak u k'aaba' k kiik	Su nombre de nuestro hermana es largo?
+s2t1kaaba_0482	Jach chowak u k'aaba' in kiiko'on	Su nombre de nuestro hermana es largo?
+s2t1kaaba_0483	Jach chowak u k'aaba' a kiike'ex	Su nombre de su hermana de ustedes es largo?
+s2t1kaaba_0484	Jach chowak u k'aaba' u kiiko'ob	Su nombre de su hermana de ellos es largo?
+s2t1kaaba_0485	Jach chowak u k'aaba' u kiiko'ob	Su nombre de su hermana de ellas es largo?
+s2t1kaaba_0486	Ba'axten ma' jats'uts in k'aaba'i'	Porqué mi nombre no es bonito?
+s2t1kaaba_0487	Ba'axten ma' jats'uts a k'aaba'i'	Porqué tu nombre no es bonito?
+s2t1kaaba_0488	Ba'axten ma' jats'uts u k'aaba'i'	Porqué su nombre no es bonito?
+s2t1kaaba_0489	Ba'axten ma' jats'uts k k'aaba'i'	Porqué nuestro nombre no es bonito?
+s2t1kaaba_0490	Ba'axten ma' jats'uts in k'aaba'oni'	Porqué nuestro nombre no es bonito?
+s2t1kaaba_0491	Ba'axten ma' jats'uts a k'aaba'exi'	Porqué su nombre de ustedes no es bonito?
+s2t1kaaba_0492	Ba'axten ma' jats'uts u k'aaba'obi'	Porqué su nombre de ellos no es bonito?
+s2t1kaaba_0493	Ba'axten ma' jats'uts u k'aaba'obi'	Porqué su nombre de ellas no es bonito?
+s2t1kaaba_0494	Tene' jach kóom u k'aaba' in kaajal	El nombre de mi pueblo es muy corto
+s2t1kaaba_0495	Teche' jach kóom u k'aaba' a kaajal	El nombre de tu pueblo es corto
+s2t1kaaba_0496	Leti'e' jach kóom u k'aaba' u kaajal	El nombre de su pueblo es corto
+s2t1kaaba_0497	To'one' jach kóom u k'aaba' k kaajal	El nombre de nuestro pueblo es corto
+s2t1kaaba_0498	To'one' jach kóom u k'aaba' in kaajalo'on	El nombre de nuestro pueblo es corto
+s2t1kaaba_0499	Te'exe' jach kóom u k'aaba' a kaajale'ex	El nombre de su pueblo de ustedes es corto
+s2t1kaaba_0500	Leti'obe' jach kóom u k'aaba' u kaajalo'ob	El nombre de su pueblo de ellos es corto
+s2t1kaaba_0501	Leti'obe' jach kóom u k'aaba' u kaajalo'ob	El nombre de su pueblo de ellas es corto
+s2t1kaaba_0502	Tene' ma' kóon u k'aaba' in kaajali'	El nombre de mi pueblo no es corto
+s2t1kaaba_0503	teche' ma' kóon u k'aaba' a kaajali'	El nombre de tu pueblo no es corto
+s2t1kaaba_0504	Leti'e' ma' kóon u k'aaba' u kaajali'	El nombre de su pueblo no es corto
+s2t1kaaba_0505	To'one' ma' kóon u k'aaba' k kaajali'	El nombre de nuestro pueblo no es corto
+s2t1kaaba_0506	To'one' ma' kóon u k'aaba' in kaajalo'oni'	El nombre de nuestro pueblo no es corto
+s2t1kaaba_0507	Te'exe' ma' kóon u k'aaba' a kaajale'exi'	El nombre de su pueblo de ustedes no es corto
+s2t1kaaba_0508	Leti'obe' ma' kóon u k'aaba' u kaajalo'obi'	El nombre de su pueblo de ellos no es corto
+s2t1kaaba_0509	Leti'obe' ma' kóon u k'aaba' u kaajalo'obi'	El nombre de su pueblo de ellas no es corto
+s2t1kaaba_0510	Kóon wáaj u k'aaba' in  kaajal teen	El nombre de mi pueblo es corto?
+s2t1kaaba_0511	Kóon wáaj u k'aaba' a  kaajal teech	El nombre de tu pueblo es corto?
+s2t1kaaba_0512	Kóon wáaj u k'aaba' u  kaajal leti'	El nombre de su pueblo es corto?
+s2t1kaaba_0513	Kóon wáaj u k'aaba' k  kaajal to'on	El nombre de nuestro pueblo es corto?
+s2t1kaaba_0514	Kóon wáaj u k'aaba' in  kaajalo'on to'on	El nombre de nuestro pueblo es corto?
+s2t1kaaba_0515	Kóon wáaj u k'aaba' a  kaajale'ex te'ex	El nombre de su pueblo de ustedes es corto?
+s2t1kaaba_0516	Kóon wáaj u k'aaba' u  kaajalo'ob leti'ob	El nombre de su pueblo de ellos es corto?
+s2t1kaaba_0517	Kóon wáaj u k'aaba' u  kaajalo'ob leti'ob	El nombre de su pueblo de ellas es corto?
+s2t1kaaba_0518	Ka'ap'éel in k'aaba'	Son dos mis nombres
+s2t1kaaba_0519	Ka'ap'éel a k'aaba'	Son dos tus nombres
+s2t1kaaba_0520	Ka'ap'éel u k'aaba'	Son dos su nombre
+s2t1kaaba_0521	Ka'ap'éel k k'aaba'	Son dos nuestro nombre
+s2t1kaaba_0522	Ka'a'p'éel in k'aaba'on	Son dos nuestro nombre
+s2t1kaaba_0523	Ka'ap'éel a k'aaba'ex	Son dos su nombre de ustedes
+s2t1kaaba_0524	Ka'ap'éel u k'aaba'ob	Son dos su nombre de ellos
+s2t1kaaba_0525	Ka'ap'éel u k'aaba'ob	Son dos su nombre de ellas
+s2t1kaaba_0526	Chéen ka'ap'éel in k'aaba'	Mi nombre solo son dos
+s2t1kaaba_0527	Chéen ka'ap'éel a k'aaba'	Tu nombre solo son dos
+s2t1kaaba_0528	Chéen ka'ap'éel u k'aaba'	Su nombre solo son dos
+s2t1kaaba_0529	Chéen ka'ap'éel k k'aaba'	Nuestro nombre solo son dos
+s2t1kaaba_0530	Chéen ka'ap'éel in k'aaba'on	Nuestro nombre solo son dos
+s2t1kaaba_0531	Chéen ka'ap'éel a k'aaba'ex	Su nombre de ustedes solo son dos
+s2t1kaaba_0532	Chéen ka'ap'éel u k'aaba'ob	Su nombre de ellos solo son dos
+s2t1kaaba_0533	Chéen ka'ap'éel u k'aaba'ob	Su nombre de ellas solo son dos
+s2t1kaaba_0534	Tene' ka'ap'éel in k'aaba'	Mi nombre son dos
+s2t1kaaba_0535	Teche' ka'ap'éel a k'aaba'	Tu nombre son dos
+s2t1kaaba_0536	Leti'e' ka'ap'éel u k'aaba'	Su nombre son dos
+s2t1kaaba_0537	To'one' ka'ap'éel k k'aaba'	Nuestro nombre son dos
+s2t1kaaba_0538	To'one' ka'ap'éel in k'aaba'on	Nuestro nombre  son dos
+s2t1kaaba_0539	Te'exe' ka'ap'éel a k'aaba'ex	Su nombre de ustedes son dos
+s2t1kaaba_0540	Leti'obe' ka'ap'éel u k'aaba'ob	Su nombre de ellos son dos
+s2t1kaaba_0541	Leti'obe' ka'ap'éel u k'aaba'ob	Su nombre de ellas son dos
+s2t1kaaba_0542	Ma' ka'ap'éel in k'aaba'i'	Mi nombre no son dos
+s2t1kaaba_0543	Ma' ka'ap'éel a k'aaba'i'	Tu nombre no son dos
+s2t1kaaba_0544	Ma' ka'ap'éel u k'aaba'i'	Su nombre no son dos
+s2t1kaaba_0545	Ma' ka'ap'éel k k'aaba'i'	Nuestro nombre no son dos
+s2t1kaaba_0546	Ma' ka'ap'éel in k'aaba'oni'	Nuestro nombre no son dos
+s2t1kaaba_0547	Ma' ka'ap'éel a k'aaba'exi'	Su nombre de ustedes no son dos
+s2t1kaaba_0548	Ma' ka'ap'éel u k'aaba'obi'	Su nombre de ellos no son dos
+s2t1kaaba_0549	Ma' ka'ap'éel u k'aaba'obi'	Su nombre de ellas no son dos
+s2t1kaaba_0550	Tene' ma' ka'ap'éel in k'aaba'i'	Mi nombre no son dos
+s2t1kaaba_0551	Teche' ma' ka'ap'éel a k'aaba'i'	Tu nombre no son dos
+s2t1kaaba_0552	Leti'e' ma' ka'ap'éel u k'aaba'i'	Su nombre no son dos
+s2t1kaaba_0553	To'one' ma' ka'ap'éel k k'aaba'i'	Nuestro nombre no son dos
+s2t1kaaba_0554	To'one' ma' ka'ap'éel in k'aaba'oni'	Nuestro nombre no son dos
+s2t1kaaba_0555	Te'exe' ma' ka'ap'éela k'aaba'exi'	Su nombre de ustedes no son dos
+s2t1kaaba_0556	Leti'obe' ma' ka'ap'éel u k'aaba'obi'	Su nombre de ellos no son dos
+s2t1kaaba_0557	Leti'obe' ma' ka'ap'éel u k'aaba'obi'	Su nombre de ellas no son dos
+s2t1kaaba_0558	Yaan wáaj ka'ap'éel in k'aaba'	Tengo dos nombres?
+s2t1kaaba_0559	Yaan wáaj ka'ap'éel a k'aaba'	Tienes dos nombres?
+s2t1kaaba_0560	Yaan wáaj ka'ap'éel u k'aaba'	Tiene ella dos nombres?
+s2t1kaaba_0561	Yaan wáaj ka'ap'éel k k'aaba'	Tenemos dos nombres?
+s2t1kaaba_0562	Yaan wáaj ka'ap'éel in k'aaba'on	Tenemos dos nombre?
+s2t1kaaba_0563	Yaan wáaj ka'ap'éel a k'aaba'ex	Ustedes tienen dos nombrew
+s2t1kaaba_0564	Yaan wáaj ka'ap'éel u k'aaba'ob	Ellos tienen dos nombres
+s2t1kaaba_0565	Yaan wáaj ka'ap'éel u k'aaba'ob	Ellas tienen dos nombres
+s2t1kaaba_0566	Ka'ap'éel wáaj in k'aaba'	Mi nombre son dos?
+s2t1kaaba_0567	Ka'ap'éel wáaj a k'aaba'	Tu nombre son dos
+s2t1kaaba_0568	Ka'ap'éel wáaj u k'aaba'	Su nombre de ella son dos?
+s2t1kaaba_0569	Ka'ap'éel wáaj u k'aaba'	Su nombre de él son dos?
+s2t1kaaba_0570	Ka'ap'éel wáaj k k'aaba'	Nuestro nombre son dos?
+s2t1kaaba_0571	Ka'a'p'éel wáaj in k'aaba'on	Nuestro nombre son dos?
+s2t1kaaba_0572	Ka'ap'éel wáaj a k'aaba'ex	Su nombre de ustedes son dos?
+s2t1kaaba_0573	Ka'ap'éel wáaj u k'aaba'ob	Su nombre de ellas son dos?
+s2t1kaaba_0574	Ka'ap'éel wáaj u k'aaba'ob	Su nombre de ellos son dos?
+s2t1kaaba_0575	Yaan kex ka'ap'éel in k'aaba'	Tengo al menos dos nombres
+s2t1kaaba_0576	Yaan kex ka'ap'éel a k'aaba'	Tienes al menos dos nombres
+s2t1kaaba_0577	Yaan kex ka'ap'éel u k'aaba'	Tiene ella al menos dos nombres
+s2t1kaaba_0578	Yaan kex ka'ap'éel u k'aaba'	Tiene él al menos dos nombres
+s2t1kaaba_0579	Yaan kexj ka'ap'éel k k'aaba'	Tenemos al menos dos nombres
+s2t1kaaba_0580	Yaan kex ka'ap'éel in k'aaba'on	Tenemos al menos dos nombres
+s2t1kaaba_0581	Yaan kex ka'ap'éel a k'aaba'ex	Tienen al menos dos nombres ustedes
+s2t1kaaba_0582	Yaan kex ka'ap'éel u k'aaba'ob	Tienen al menos dos nombres ellas
+s2t1kaaba_0583	Yaan kex ka'ap'éel u k'aaba'ob	Tienen al menos dos nombres ellos
+s2t1kaaba_0584	Mina'an ka'ap'éel in k'aaba'	No tengo dos nombres
+s2t1kaaba_0585	Mina'an ka'ap'éel a k'aaba'	No tienes dos nombres
+s2t1kaaba_0586	Mina'an ka'ap'éel u k'aaba'	No tiene él dos nombres
+s2t1kaaba_0587	Mina'an ka'ap'éel u k'aaba'	No tiene ella dos nombres
+s2t1kaaba_0588	Mina'an ka'ap'éel k k'aaba'	No tenemos dos nombres
+s2t1kaaba_0589	Mina'an ka'ap'éel in k'aaba'on	No tenemos dos nombres
+s2t1kaaba_0590	Mina'an ka'ap'éel a k'aaba'ex	No tienen dos nombres ustedes
+s2t1kaaba_0591	Mina'an ka'ap'éel u k'aaba'ob	No tienen ellos dos nombres
+s2t1kaaba_0592	Mina'an ka'ap'éel u k'aaba'ob	No tienen ellas dos nombres
+s2t1kaaba_0593	Tene' mina'an ka'ap'éel in k'aaba'	Yo no tengo dos nombres
+s2t1kaaba_0594	Teche' mina'an ka'ap'éel a k'aaba'	Tú no tienes dos nombres
+s2t1kaaba_0595	Leti'e' mina'an ka'ap'éel u k'aaba'	No tiene él dos nombres
+s2t1kaaba_0596	Leti'e' mina'an ka'ap'éel u k'aaba'	No tiene ella dos nombres
+s2t1kaaba_0597	To'one' mina'an ka'ap'éel k k'aaba'	Nosotros no tenemos dos nombres
+s2t1kaaba_0598	To'one' mina'an ka'ap'éel in k'aaba'on	Nosotros no tenemos dos nombres
+s2t1kaaba_0599	Te'exe' mina'an ka'ap'éel a k'aaba'ex	Ustedes no tienen dos nombres
+s2t1kaaba_0600	Leti'obe' mina'an ka'ap'éel u k'aaba'ob	Ellos no tienen dos nombres
+s2t1kaaba_0601	Leti'obe' mina'an ka'ap'éel u k'aaba'ob	Ellas no tienen dos nombres
+s2t1kaaba_0602	Míin mix ka'ap'éel in k'aaba'i'	A lo mejor ni tengo  dos nombres
+s2t1kaaba_0603	Míin mix ka'ap'éel a k'aaba'i'	A lo mejor ni tienes dos nombres
+s2t1kaaba_0604	Míin mix ka'ap'éel u k'aaba'i'	A lo mejor él ni tiene dos nombres
+s2t1kaaba_0605	Míin mix ka'ap'éel u k'aaba'i'	A lo mejor ella ni tiene dos nombres
+s2t1kaaba_0606	Míin mix ka'ap'éel k k'aaba'i'	A lo mejor ni tenemos dos nombres
+s2t1kaaba_0607	Míin mix ka'ap'éel in k'aaba'oni'	A lo mejor ni tenemos dos nombres
+s2t1kaaba_0608	Míin mix ka'ap'éel a k'aaba'exi'	A lo mejor ni tienen ustedes dos nombres
+s2t1kaaba_0609	Míin mix ka'ap'éel u k'aaba'obi'	A lo mejor ellos ni tienen dos nombres
+s2t1kaaba_0610	Míin mix ka'ap'éel u k'aaba'obi'	A lo mejor ellas ni tienen dos nombres
+s2t1kaaba_0611	Ba'axten ka'ap'éel in k'aaba'	Porqué tengo dos nombres?
+s2t1kaaba_0612	Ba'axten ka'ap'éel a k'aaba'	Porqué tienes dos nombres?
+s2t1kaaba_0613	Ba'axten ka'ap'éel u k'aaba'	Porqué él tiene dos nombres?
+s2t1kaaba_0614	Ba'axten ka'ap'éel u k'aaba'	Porqué ella tiene dos nombres?
+s2t1kaaba_0615	Ba'axten ka'ap'éel k k'aaba'	Porqué tenemos dos nombres?
+s2t1kaaba_0616	Ba'axten ka'ap'éel in k'aaba'on	Porqué tenemos dos nombres?
+s2t1kaaba_0617	Ba'axten ka'ap'éel a k'aaba'ex	Porque ustedes tienen dos nombres?
+s2t1kaaba_0618	Ba'axten ka'ap'éel u k'aaba'ob	Porqué ellos tienen dos nombres?
+s2t1kaaba_0619	Ba'axten ka'ap'éel u k'aaba'ob	Porqué ellas tienen dos nombres?
+s2t1kaaba_0620	Tene' óoxp'éel in k'aaba'	Yo tengo tres nombres
+s2t1kaaba_0621	Teche' óoxp'éel a k'aaba'	Tu tienes tres nombres
+s2t1kaaba_0622	Leti'e' óoxp'éel u k'aaba'	Él tiene tres nombres
+s2t1kaaba_0623	Leti'e' óoxp'éel u k'aaba'	Ella tiene tres nombres
+s2t1kaaba_0624	To'one' óoxp'éel k k'aaba'	Nosotros tenemos tres nombres
+s2t1kaaba_0625	To'one' óoxp'éel in k'aaba'on	Nosotros tenemos tres nombres
+s2t1kaaba_0626	Te'exe' óoxp'éel a k'aaba'ex	Ustedes tienen tres nombres
+s2t1kaaba_0627	Leti'obe' óoxp'éel u k'aaba'ob	Ellos tienen tres nombres
+s2t1kaaba_0628	Leti'obe' óoxp'éel u k'aaba'ob	Ellas tienen tres nombres
+s2t1kaaba_0629	Yaan ka'ap'éel in k'aaba'	Tengo dos nombres
+s2t1kaaba_0630	Yaan ka'ap'éel a k'aaba'	Tienes dos nombres
+s2t1kaaba_0631	Yaan ka'ap'éel u k'aaba'	Tiene él dos nombres
+s2t1kaaba_0632	Yaan ka'ap'éel k k'aaba'	Tenemos dos nombres?
+s2t1kaaba_0633	Yaan ka'ap'éel in k'aaba'on	Tenemos dos nombres?
+s2t1kaaba_0634	Yaan ka'ap'éel a k'aaba'ex	Tienen ustedes dos nombres
+s2t1kaaba_0635	Yaan ka'ap'éel u k'aaba'ob	Tienen dos nombres ellos
+s2t1kaaba_0636	Yaan ka'ap'éel u k'aaba'ob	Tienen dos nombres ellas
+s2t1kaaba_0637	Tin wa'alaj ka'ap'éel in k'aaba'	Mencioné que son dos mis nombres
+s2t1kaaba_0638	Ta wa'alaj ka'ap'éel a k'aaba'	Mencionaste que son dos tus nombres
+s2t1kaaba_0639	Tu ya'alaj ka'ap'éel u k'aaba'	Mencionó que son dos tus nombres
+s2t1kaaba_0640	Tek a'alaj ka'ap'éel k k'aaba'	Mencionamos que son dos nuestros nombres
+s2t1kaaba_0641	Tin wa'alajo'on ka'ap'éel in k'aaba'on	Mencionamos que son dos nuestros nombres
+s2t1kaaba_0642	Ta wa'alaje'ex ka'ap'éel a k'aaba'ex	Mencionaron ustedes que son dos sus nombres
+s2t1kaaba_0643	Tu ya'alajo'ob ka'ap'éel u k'aaba'ob	Mencionaron ellos que son dos sus nombres.
